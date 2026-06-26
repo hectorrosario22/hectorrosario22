@@ -112,6 +112,5 @@ I'm interested in remote backend or .NET roles where I can work on:
 
 ## Let's connect
 
-[Portfolio](https://portfolio.hrosario.dev)  
 [LinkedIn](https://www.linkedin.com/in/hector-rosario)  
 [Email](mailto:me@hrosario.dev)
