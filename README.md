@@ -113,4 +113,4 @@ I'm interested in remote full stack or backend .NET roles where I can work on:
 ## Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/hector-rosario)
-[Email](mailto:me@hrosario.dev)
+[Email](mailto:hectorjuniorrosario22@gmail.com)
