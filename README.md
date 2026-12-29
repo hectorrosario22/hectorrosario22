@@ -30,6 +30,6 @@ Most of my professional work lives in private repositories.
 | Cloud and messaging | Azure, Azure Service Bus, Azure DevOps, RabbitMQ, Docker, AWS |
 | Data | SQL Server, PostgreSQL, Redis |
 | Testing | xUnit, Jest |
-| AI-assisted development | Claude Code, GitHub Copilot, Cursor |
+| AI-assisted development | Claude Code, GitHub Copilot |
 
 Open to remote full stack or backend .NET roles.
